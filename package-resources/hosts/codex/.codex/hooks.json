@@ -1,0 +1,45 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "dove hook session-start --host codex"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "dove hook user-prompt-submit --host codex"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "dove hook stop --host codex"
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "dove|dove-mentor|dove-check|dove-dreamer",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "dove hook subagent-start --host codex"
+          }
+        ]
+      }
+    ]
+  }
+}

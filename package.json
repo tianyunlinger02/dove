@@ -1,0 +1,72 @@
+{
+  "name": "dove",
+  "version": "3.6.79",
+  "description": "Local-first Markdown research workflow for papers, experiments, figures, review, and revision.",
+  "type": "module",
+  "bin": {
+    "dove": "bin/dove-package.mjs"
+  },
+  "files": [
+    "package-resources/hosts/**",
+    "dove.png",
+    "docs/assets/dove-flight.webp",
+    "docs/assets/star.gif",
+    "bin/dove-package.mjs",
+    "docs/README.md",
+    "docs/AUTHOR_PREFERENCES.md",
+    "docs/TOPIC_CRITERIA.md",
+    "docs/INSTALL.md",
+    "docs/USAGE.md",
+    "docs/PACKAGING.md",
+    "docs/CAPABILITY_MATRIX.md",
+    "docs/DOVE_COMMAND_OUTPUT_SAMPLES.md",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "dove": "node ./bin/dove.mjs",
+    "doctor": "node ./bin/dove.mjs doctor",
+    "commands:generate": "node ./scripts/generate-command-adapters-cli.mjs",
+    "commands:check": "node ./scripts/generate-command-adapters-cli.mjs --check",
+    "test": "node ./scripts/run-tests.mjs",
+    "installation:validate": "node ./scripts/validate-installation.mjs",
+    "uninstall:validate": "node ./scripts/validate-uninstall.mjs",
+    "package:validate": "node ./scripts/validate-package.mjs",
+    "check": "npm run commands:check && npm run build && npm run test && npm run uninstall:validate && npm run installation:validate",
+    "release:check": "npm run check && npm run package:validate --",
+    "build": "node ./scripts/build-package.mjs",
+    "prepare": "npm run build",
+    "postinstall": "node ./bin/dove-package.mjs projects postinstall"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "directories": {
+    "doc": "docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tianyunlinger02/dove.git"
+  },
+  "keywords": [
+    "research",
+    "academic-writing",
+    "experiments",
+    "claude-code",
+    "markdown",
+    "cli"
+  ],
+  "author": "tianyunlinger02",
+  "license": "SEE LICENSE IN LICENSE",
+  "bugs": {
+    "url": "https://github.com/tianyunlinger02/dove/issues"
+  },
+  "homepage": "https://github.com/tianyunlinger02/dove#readme",
+  "devDependencies": {
+    "@inquirer/prompts": "^7.10.1",
+    "esbuild": "^0.28.1",
+    "smol-toml": "1.9.1"
+  }
+}
