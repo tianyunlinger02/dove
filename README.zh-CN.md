@@ -108,3 +108,5 @@ Dove 属于源码可用（source-available）软件。该许可不授予一般�
 - **怎样从实验走向论文。** [ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)、[autoresearch](https://github.com/karpathy/autoresearch) 和 [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) 为自主实验、积累证据和组织论文提供了不同的思路。
 - **怎样从文献中找到新思路。** [IdeaScientist](https://github.com/jiarui-liu/IdeaScientist) 启发我们跨领域寻找可借鉴的机制。[AISafetyHot-Hub](https://github.com/wuyoscar/AISafetyHot-Hub) 展示了怎样把日常阅读积累成可以按方向复用的文献库。
 - **怎样把研究讲清楚。** [AutoFigure-Edit](https://github.com/ResearAI/AutoFigure-Edit) 和 [Top-Conf Figure Gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) 为论文图的构思和可编辑制图提供了参考。[Paper Writing Tips](https://github.com/jbhuang0604/awesome-tips/blob/main/paper-writing.md) 和 [Academic Humanizer](https://github.com/AIScientists-Dev/academic-humanizer) 启发我们把科学解释写得更清楚，同时保持原有的证据强度。
+
+我们认同 [LINUX DO](https://linux.do/) 社区倡导的“真诚、友善、团结、专业”。感谢每一位乐于分享经验、耐心答疑的社区成员。
